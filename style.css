@@ -1,0 +1,46 @@
+body {
+    background-color: #e8f5e9;
+    font-family: "Tajawal", sans-serif;
+    color: #2e3d27;
+    line-height: 1.8;
+    margin: 40px;
+}
+
+.student-info {
+    background-color: #a5d6a7;
+    color: #1b5e20;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #2e7d32;
+    text-align: center;
+}
+
+h2 {
+    color: #388e3c;
+    margin-top: 20px;
+}
+
+p {
+    font-size: 18px;
+}
+
+ul, ol, dl {
+    margin-left: 30px;
+    font-size: 17px;
+}
+
+a {
+    color: #1565c0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
